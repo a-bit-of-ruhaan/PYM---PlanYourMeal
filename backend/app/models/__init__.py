@@ -1,0 +1,33 @@
+from app.models.catalog import (
+    AiMenuCache,
+    AiRequestLog,
+    BudgetExpense,
+    City,
+    CityIngredientPrice,
+    CommunityPriceSubmission,
+    Ingredient,
+    Recipe,
+    RecipeIngredient,
+    User,
+    UserMealPlan,
+    UserMealPlanItem,
+    UserPriceOverride,
+    UserProfile,
+)
+
+__all__ = [
+    "AiMenuCache",
+    "AiRequestLog",
+    "BudgetExpense",
+    "City",
+    "CityIngredientPrice",
+    "CommunityPriceSubmission",
+    "Ingredient",
+    "Recipe",
+    "RecipeIngredient",
+    "User",
+    "UserMealPlan",
+    "UserMealPlanItem",
+    "UserPriceOverride",
+    "UserProfile",
+]
